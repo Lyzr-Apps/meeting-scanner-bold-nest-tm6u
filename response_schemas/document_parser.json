@@ -1,0 +1,13 @@
+{
+  "agent_name": "Document Parser Agent",
+  "agent_id": "699654807952db745690f198",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "parsed_content": "string",
+    "document_title": "string",
+    "status": "string",
+    "word_count": "number"
+  }
+}

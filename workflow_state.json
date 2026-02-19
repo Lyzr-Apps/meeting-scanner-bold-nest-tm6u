@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "gmail_fetcher": {
+      "agent_id": "69965498ef47c22e402b0274",
+      "type": "sub-agent"
+    },
+    "document_parser": {
+      "agent_id": "699654807952db745690f198",
+      "type": "sub-agent"
+    },
+    "email_summary": {
+      "agent_id": "6996549857d2aa7a58533dcf",
+      "type": "independent",
+      "file_output": true
+    },
+    "extraction_coordinator": {
+      "agent_id": "699654ad7952db745690f19a",
+      "type": "manager",
+      "managed_agents": [
+        "69965498ef47c22e402b0274",
+        "699654807952db745690f198"
+      ]
+    }
+  }
+}

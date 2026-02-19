@@ -1,0 +1,22 @@
+{
+  "agent_name": "Extraction Coordinator",
+  "agent_id": "699654ad7952db745690f19a",
+  "agent_type": "manager",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "action_items": [
+      {
+        "action_item": "string",
+        "assignee_name": "string",
+        "assignee_email": "string",
+        "deadline": "string",
+        "status": "string"
+      }
+    ],
+    "total_items": "number",
+    "sources_used": ["string"],
+    "status": "string",
+    "message": "string"
+  }
+}

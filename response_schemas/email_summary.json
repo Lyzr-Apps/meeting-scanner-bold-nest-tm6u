@@ -1,0 +1,15 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "6996549857d2aa7a58533dcf",
+  "agent_type": "independent",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "email_sent": "boolean",
+    "recipient": "string",
+    "subject": "string",
+    "csv_data": "string",
+    "status": "string",
+    "message": "string"
+  }
+}

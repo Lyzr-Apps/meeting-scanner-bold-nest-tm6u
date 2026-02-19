@@ -1,0 +1,20 @@
+{
+  "agent_name": "Gmail Fetcher Agent",
+  "agent_id": "69965498ef47c22e402b0274",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "email_content": "string",
+    "email_count": "number",
+    "status": "string",
+    "emails": [
+      {
+        "subject": "string",
+        "sender": "string",
+        "date": "string",
+        "body": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "Extraction Coordinator",
+  "agent_id": "699654ad7952db745690f19a",
+  "description": "Coordinates fetching meeting notes from Gmail and Google Docs, aggregates content, and uses LLM to extract action items with assignee names, emails, and deadlines into a structured format",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_items": [
+      {
+        "action_item": "string",
+        "assignee_name": "string",
+        "assignee_email": "string",
+        "deadline": "string",
+        "status": "string"
+      }
+    ],
+    "total_items": "number",
+    "sources_used": [
+      "string"
+    ],
+    "status": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "action_items": [
+      {
+        "action_item": "sample string",
+        "assignee_name": "sample string",
+        "assignee_email": "sample string",
+        "deadline": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "total_items": 0,
+    "sources_used": [
+      "sample string"
+    ],
+    "status": "sample string",
+    "message": "sample string"
+  }
+}
